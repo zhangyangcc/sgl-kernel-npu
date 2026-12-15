@@ -95,6 +95,8 @@ python3 -m pytest tests/python/operators/examples/test_add_example.py \
 
 Wheel builds look up the exact installed CANN release under [`third_party/profiles`](../third_party/profiles). Each JSON profile pins the source repository, revision, build commands and operators for each architecture. The profile selector is its filename without `.json`. For example, the following previews the `ops_transformer` profile for CANN 9.2.0 and arch 3510 without a toolkit, NPU, clone or compilation.
 
+Third-party builds target `ascend910b` for arch 2201 and `ascend950` for arch 3510.
+
 ```bash
 python3 setup.py --arch-version 3510 --third-party ops_transformer \
   --plan --cann-version 9.2.0

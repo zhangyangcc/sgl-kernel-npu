@@ -95,6 +95,8 @@ python3 -m pytest tests/python/operators/examples/test_add_example.py \
 
 构建 wheel 时，程序按实际安装的 CANN 版本在 [`third_party/profiles`](../third_party/profiles) 下查找 JSON 配置文件。每份配置指定上游仓库、提交版本、构建命令和各架构的算子。`--third-party` 接受去掉 `.json` 后缀的文件名。下面预览 CANN 9.2.0、arch 3510 对应的 `ops_transformer` 构建命令，无需安装工具包或 NPU，也不会下载源码或编译。
 
+第三方算子的 arch 2201 构建目标固定为 `ascend910b`；arch 3510 目标仍为 `ascend950`。
+
 ```bash
 python3 setup.py --arch-version 3510 --third-party ops_transformer \
   --plan --cann-version 9.2.0

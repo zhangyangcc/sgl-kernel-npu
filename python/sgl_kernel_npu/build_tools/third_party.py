@@ -20,7 +20,7 @@ from build_tools.cann import PROJECT_ROOT, run
 _ADAPTERS = {"ops_transformer", "cann_recipes_infer"}
 
 # Third-party builds use a single SoC target for each architecture.
-_SOC_BY_ARCH = {"2201": "ascend910_93", "3510": "ascend950"}
+_SOC_BY_ARCH = {"2201": "ascend910b", "3510": "ascend950"}
 
 
 @lru_cache(maxsize=None)
